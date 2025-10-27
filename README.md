@@ -1,0 +1,2 @@
+# nextmovie
+A personal web application that recommends random movies using data from TMDb. Users can get fully random suggestions or filter results by parameters such as rating, genre, and release year.
